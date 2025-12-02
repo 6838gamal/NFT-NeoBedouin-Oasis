@@ -1,0 +1,13 @@
+
+{
+    "mint_title": "Mint a NeoBedouin",
+    "mint_subtitle": "Secure your piece of the Oasis. Each mint is a unique, randomly generated NFT.",
+    "mint_price": "Price",
+    "mint_amount": "Amount",
+    "mint_max_per_wallet": "Max {max} per wallet",
+    "mint_total": "Total",
+    "mint_button_minting": "Minting...",
+    "mint_minted_count": "{minted} / {total} minted",
+    "mint_toast_success_title": "Mint Successful!",
+    "mint_toast_success_desc": "You have successfully minted {count} NeoBedouin NFT(s)."
+}

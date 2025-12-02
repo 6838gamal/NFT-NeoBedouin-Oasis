@@ -1,0 +1,13 @@
+
+{
+    "mint_title": "سك نيوبدو",
+    "mint_subtitle": "احصل على قطعتك من الواحة. كل عملية سك هي رمز فريد يتم إنشاؤه عشوائيًا.",
+    "mint_price": "السعر",
+    "mint_amount": "الكمية",
+    "mint_max_per_wallet": "الحد الأقصى {max} لكل محفظة",
+    "mint_total": "المجموع",
+    "mint_button_minting": "جارٍ السك...",
+    "mint_minted_count": "تم سك {minted} / {total}",
+    "mint_toast_success_title": "نجاح السك!",
+    "mint_toast_success_desc": "لقد قمت بسك {count} من رموز نيوبدو بنجاح."
+}

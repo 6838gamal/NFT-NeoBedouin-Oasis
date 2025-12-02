@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A vast desert at night under a starry sky with a futuristic glow.",
+      "imageUrl": "https://images.unsplash.com/photo-1581610186406-5f6e9f9edbc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZXNlcnQlMjBuaWdodHxlbnwwfHx8fDE3NjQ1NDE2MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert night"
+    },
+    {
+      "id": "nft-1",
+      "description": "A portrait of a bedouin figure with futuristic neon accessories.",
+      "imageUrl": "https://images.unsplash.com/photo-1729209085050-0275de5d52e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdXR1cmlzdGljJTIwYmVkb3VpbnxlbnwwfHx8fDE3NjQ2MDcyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic bedouin"
+    },
+    {
+      "id": "nft-2",
+      "description": "A glowing oasis in a dark desert, with holographic plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1665991063977-402ae7450de7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjBvYXNpc3xlbnwwfHx8fDE3NjQ1NjA5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert oasis"
+    },
+    {
+      "id": "nft-3",
+      "description": "A camel adorned with cyberpunk-style mechanical parts and lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1538916282654-fcd6f38056dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBjYW1lbHxlbnwwfHx8fDE3NjQ2MDcyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk camel"
+    },
+    {
+      "id": "nft-4",
+      "description": "An ancient arabic astrolabe glowing with neon circuits.",
+      "imageUrl": "https://images.unsplash.com/photo-1578902592469-890ca26340c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmdXR1cmlzdGljJTIwYXN0cm9sYWJlfGVufDB8fHx8MTc2NDYwNzIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic astrolabe"
+    },
+    {
+      "id": "nft-5",
+      "description": "A futuristic scimitar with a glowing edge.",
+      "imageUrl": "https://images.unsplash.com/photo-1737846162458-226d4af2c938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xvd2luZyUyMHNjaW1pdGFyfGVufDB8fHx8MTc2NDYwNzIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing scimitar"
+    },
+    {
+      "id": "nft-6",
+      "description": "A holographic map of ancient trade routes over a desert landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1742194865399-2ed44135acf7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG9sb2dyYXBoaWMlMjBtYXB8ZW58MHx8fHwxNzY0NjA3MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holographic map"
+    },
+    {
+      "id": "team-1",
+      "description": "Portrait of a male team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1623366302587-b38b1ddaefd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG1hbnxlbnwwfHx8fDE3NjQ1ODYxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait man"
+    },
+    {
+      "id": "team-2",
+      "description": "Portrait of a female team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHdvbWFufGVufDB8fHx8MTc2NDUwMzI3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait woman"
+    },
+    {
+      "id": "team-3",
+      "description": "Portrait of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1646498263941-877307175fff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0cmFpdCUyMHBlcnNvbnxlbnwwfHx8fDE3NjQ1MTQ4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait person"
+    }
+  ]
+}

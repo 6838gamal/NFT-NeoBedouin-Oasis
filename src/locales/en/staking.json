@@ -1,0 +1,23 @@
+
+{
+  "staking_title": "Staking & Rewards",
+  "staking_subtitle": "Stake your NFTs to earn $OASIS tokens and other exclusive rewards.",
+  "staking_staked_title": "NFTs Staked",
+  "staking_staked_desc": "out of {count} owned",
+  "staking_rewards_title": "Claimable Rewards",
+  "staking_rewards_desc": "$OASIS Tokens",
+  "staking_apy_title": "Estimated APY",
+  "staking_apy_desc": "Subject to change",
+  "staking_staked_assets_title": "Your Staked Assets",
+  "staking_staked_assets_desc": "These NFTs are currently earning rewards.",
+  "staking_claim_all_button": "Claim All Rewards",
+  "rarity": "Rarity",
+  "action": "Action",
+  "staking_unstake_button": "Unstake",
+  "staking_no_staked_nfts": "No NFTs staked",
+  "staking_unstaked_assets_title": "Your Unstaked Assets",
+  "staking_unstaked_assets_desc": "These NFTs are in your wallet and can be staked.",
+  "staking_stake_all_button": "Stake All",
+  "staking_stake_button": "Stake",
+  "staking_no_unstaked_nfts": "No unstaked NFTs available"
+}

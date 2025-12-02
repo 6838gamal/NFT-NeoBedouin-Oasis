@@ -1,0 +1,23 @@
+
+{
+  "staking_title": "التخزين والمكافآت",
+  "staking_subtitle": "قم بتخزين رموزك غير القابلة للاستبدال لكسب رموز $OASIS ومكافآت حصرية أخرى.",
+  "staking_staked_title": "الرموز المخزنة",
+  "staking_staked_desc": "من أصل {count} مملوكة",
+  "staking_rewards_title": "المكافآت القابلة للمطالبة",
+  "staking_rewards_desc": "رموز $OASIS",
+  "staking_apy_title": "العائد السنوي المقدر",
+  "staking_apy_desc": "قابل للتغيير",
+  "staking_staked_assets_title": "أصولك المخزنة",
+  "staking_staked_assets_desc": "هذه الرموز تكسب حاليًا مكافآت.",
+  "staking_claim_all_button": "المطالبة بكل المكافآت",
+  "rarity": "الندرة",
+  "action": "الإجراء",
+  "staking_unstake_button": "إلغاء التخزين",
+  "staking_no_staked_nfts": "لا توجد رموز مخزنة",
+  "staking_unstaked_assets_title": "أصولك غير المخزنة",
+  "staking_unstaked_assets_desc": "هذه الرموز في محفظتك ويمكن تخزينها.",
+  "staking_stake_all_button": "تخزين الكل",
+  "staking_stake_button": "تخزين",
+  "staking_no_unstaked_nfts": "لا توجد رموز غير مخزنة متاحة"
+}
